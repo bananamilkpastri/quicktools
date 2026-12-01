@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>QuickTools — Free Online QR Code Generator, Password Generator &amp; Word Counter</title>
+  <meta name="description" content="Free, fast, and secure online tools: generate QR codes, create strong random passwords, and count words or characters instantly in your browser." />
+  <meta name="keywords" content="free qr code generator, strong password generator, word counter online, character counter, free online tools" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#" class="brand">
+        <span class="brand-icon">⚡</span>
+        <div>
+          <span class="brand-name">Quick<span>Tools</span></span>
+          <p class="brand-tag">Free, Fast &amp; 100% Browser-Based Online Utilities</p>
+        </div>
+      </a>
+      <button id="theme-toggle" class="btn-util">🌙 Dark Mode</button>
+    </div>
+  </header>
+
+  <main class="container main-wrap">
+    <!-- Top Adsterra 728x90 -->
+    <div class="ad-banner-top">
+      <span class="ad-label">Advertisement</span>
+      <script>
+        atOptions = {
+          'key' : '35faeb4538c51ff1e92b23471acedd91',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script data-cfasync="false" src="https://czernik.org/22/35faeb4538c51ff1e92b23471acedd91"></script>
+    </div>
+
+    <!-- Tool Tabs -->
+    <div class="tool-tabs">
+      <button class="tab-btn active" data-tab="qr">📱 QR Code Generator</button>
+      <button class="tab-btn" data-tab="pass">🔐 Password Generator</button>
+      <button class="tab-btn" data-tab="word">📝 Word Counter</button>
+    </div>
+
+    <!-- Tool 1: QR Code Generator -->
+    <section id="tab-qr" class="tool-card active">
+      <h1>Free QR Code Generator</h1>
+      <p class="tool-desc">Enter any URL or text below to generate a high-quality QR code instantly.</p>
+      <div class="input-group">
+        <input type="text" id="qr-input" placeholder="https://example.com" value="https://bananamilkpastri.github.io/quicktools/" />
+        <button id="qr-btn" class="btn-primary">Generate QR</button>
+      </div>
+      <div class="qr-output">
+        <img id="qr-img" src="" alt="Generated QR Code" />
+        <a id="qr-download" href="#" download="qrcode.png" class="btn-secondary">Download PNG</a>
+      </div>
+    </section>
+
+    <!-- Tool 2: Password Generator -->
+    <section id="tab-pass" class="tool-card">
+      <h1>Strong Password Generator</h1>
+      <p class="tool-desc">Create secure, random passwords to protect your online accounts.</p>
+      <div class="pass-display">
+        <input type="text" id="pass-output" readonly />
+        <button id="pass-copy" class="btn-secondary">Copy</button>
+      </div>
+      <div class="pass-controls">
+        <label>Length: <strong id="pass-len-val">16</strong>
+          <input type="range" id="pass-len" min="8" max="32" value="16" />
+        </label>
+        <label><input type="checkbox" id="pass-upper" checked /> Uppercase (A-Z)</label>
+        <label><input type="checkbox" id="pass-num" checked /> Numbers (0-9)</label>
+        <label><input type="checkbox" id="pass-sym" checked /> Symbols (!@#$)</label>
+      </div>
+      <button id="pass-gen" class="btn-primary">Generate New Password</button>
+    </section>
+
+    <!-- Tool 3: Word Counter -->
+    <section id="tab-word" class="tool-card">
+      <h1>Online Word &amp; Character Counter</h1>
+      <p class="tool-desc">Paste or type your text below to count words, characters, sentences, and reading time.</p>
+      <textarea id="word-input" rows="7" placeholder="Type or paste your text here..."></textarea>
+      <div class="stats-grid">
+        <div class="stat-box"><span id="stat-words">0</span><small>Words</small></div>
+        <div class="stat-box"><span id="stat-chars">0</span><small>Characters</small></div>
+        <div class="stat-box"><span id="stat-sentences">0</span><small>Sentences</small></div>
+        <div class="stat-box"><span id="stat-read">0 min</span><small>Reading Time</small></div>
+      </div>
+    </section>
+
+    <!-- Bottom Native Banner Adsterra -->
+    <section class="ad-native-box">
+      <div class="ad-label">Sponsored Content</div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://czernik.org/21/1af07c575cee4e0c41226ec84d8b6fd0"></script>
+      <div id="container-1af07c575cee4e0c41226ec84d8b6fd0"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year-now">2026</span> <strong>QuickTools</strong> — Free Online Utilities. All processing happens locally in your browser.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
